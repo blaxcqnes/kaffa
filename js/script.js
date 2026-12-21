@@ -1,17 +1,17 @@
 let smallAndMobileScreens = window.matchMedia(
-  '(min-width: 300px) and (max-width: 766.9px)'
+  '(min-width: 300px) and (max-width: 766.9px)',
 );
 
 let smallScreen = window.matchMedia(
-  '(min-width: 300px) and (max-width: 399px)'
+  '(min-width: 300px) and (max-width: 399px)',
 );
 
 let mobileScreen = window.matchMedia(
-  '(min-width: 399px) and (max-width: 767px)'
+  '(min-width: 399px) and (max-width: 767px)',
 );
 
 let tabletScreen = window.matchMedia(
-  '(min-width: 767px) and (max-width: 1023px)'
+  '(min-width: 767px) and (max-width: 1023px)',
 );
 
 let tabletAndlargeScreens = window.matchMedia('(min-width: 767px)');
@@ -142,6 +142,7 @@ goToButton.addEventListener('click', function () {
   } else {
     goToContents.classList.remove('goToContentsVisible');
     goToContents.classList.add('goToContents');
+    goToContents.style.pointerEvent = 'none';
     oneArrow.style.transform = 'unset';
   }
 
@@ -262,6 +263,10 @@ function hideNavMob() {
   blogLists.classList.add('blogLists');
   navBarBlogs.style.height = '30px';
   blogsArrow.style.transform = 'unset';
+  backToTopFunction.style.visibility = 'visible';
+  goToButton.style.visibility = 'visible';
+  backToTopFunction.style.opacity = '1';
+  goToButton.style.opacity = '1';
   //////////////////////////////////////////////////////////////
   topOne.style.transition = 'all 0.2s ease';
   topOne.style.opacity = '1';
@@ -311,6 +316,10 @@ function showNavMob() {
   navMobMenu.style.opacity = '1';
   navMobContent.style.opacity = '1';
   navMobClose.addEventListener('click', hideNavMob);
+  backToTopFunction.style.visibility = 'hidden';
+  goToButton.style.visibility = 'hidden';
+  backToTopFunction.style.opacity = '0';
+  goToButton.style.opacity = '0';
   /////////////////////////////////////////////////////////////
   topOne.style.transition = 'all 0.2s ease';
   topOne.style.opacity = '0.5';

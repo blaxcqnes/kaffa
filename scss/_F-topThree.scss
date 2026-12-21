@@ -136,6 +136,10 @@
         align-items: center;
         cursor: pointer;
 
+        @media (min-width: 300px) and (max-width: 767px) {
+          cursor: unset;
+        }
+
         #pic {
           background-image: url('../images/F-topThree/svgs/download.svg');
           width: 21px;
@@ -149,6 +153,10 @@
         column-gap: 10px;
         align-items: center;
         cursor: pointer;
+
+        @media (min-width: 300px) and (max-width: 767px) {
+          cursor: unset;
+        }
 
         #pic {
           background-image: url('../images/F-topThree/svgs/call.svg');
@@ -192,6 +200,9 @@
 
         &:hover {
           cursor: pointer;
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
           background-color: #1d3520;
         }
       }
@@ -207,6 +218,9 @@
 
         &:hover {
           cursor: pointer;
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
           background-color: #4b4b4b;
         }
       }

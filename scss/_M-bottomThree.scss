@@ -291,12 +291,15 @@
 
           @media (min-width: 379px) and (max-width: 1266px) {
             width: 33%;
-            height: 45px;
+            height: 46px;
             font-size: 12px;
           }
 
           &:hover {
             cursor: pointer;
+            @media (min-width: 300px) and (max-width: 767px) {
+              cursor: unset;
+            }
             background-color: #1d3520;
           }
         }

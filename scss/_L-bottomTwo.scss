@@ -123,7 +123,7 @@
       }
 
       @media (min-width: 300px) and (max-width: 449px) {
-        margin-top: -80px;
+        margin-top: -150px;
       }
 
       @media (min-width: 449px) and (max-width: 599px) {
@@ -273,6 +273,9 @@
 
               &:hover {
                 cursor: pointer;
+                @media (min-width: 300px) and (max-width: 767px) {
+                  cursor: unset;
+                }
                 background-color: #1d3520;
               }
             }
@@ -283,6 +286,9 @@
 
               &:hover {
                 cursor: pointer;
+                @media (min-width: 300px) and (max-width: 767px) {
+                  cursor: unset;
+                }
                 background-color: #4b4b4b;
               }
             }
@@ -457,6 +463,9 @@
 
         &:hover {
           cursor: pointer;
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
           background-color: #1d3520;
         }
       }
@@ -605,6 +614,9 @@
 
         &:hover {
           cursor: pointer;
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
           background-color: #1d3520;
         }
       }
@@ -753,6 +765,9 @@
 
         &:hover {
           cursor: pointer;
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
           background-color: #1d3520;
         }
       }
@@ -901,6 +916,9 @@
 
         &:hover {
           cursor: pointer;
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
           background-color: #1d3520;
         }
       }

@@ -11,14 +11,18 @@
     flex-direction: column-reverse;
     row-gap: 5px;
     width: 250px;
-    height: fit-content;
-    // align-items: center;
+    height: 0;
     position: fixed;
     bottom: 20px;
     right: 20px;
     opacity: 1;
     z-index: 1;
     cursor: pointer;
+    animation: all 0.2s ease;
+
+    @media (min-width: 300px) and (max-width: 767px) {
+      cursor: unset;
+    }
 
     #goToButton {
       display: flex;
@@ -28,8 +32,10 @@
       align-self: end;
       width: 81px;
       padding: 10px;
+      border: none;
       border-radius: 5px;
       background-color: #1d1d1d;
+      animation: all 0.2s ease;
 
       &:hover {
         background-color: #4b4b4b;
@@ -50,16 +56,17 @@
     }
 
     .goToContentsVisible {
+      display: flex;
+      flex-direction: column;
       visibility: visible;
       z-index: 1;
       opacity: 1;
-      display: flex;
-      flex-direction: column;
+      padding: 5px;
       row-gap: 5px;
       align-items: baseline;
-      padding: 5px;
       background-color: #1d1d1d;
       border-radius: 5px;
+      animation: 0.2s all ease;
 
       #goToTopOne {
         width: 100%;
@@ -180,15 +187,17 @@
     }
 
     .goToContents {
-      visibility: hidden;
-      z-index: 0;
-      opacity: 0;
+      animation: 0.2s all ease;
       display: flex;
       flex-direction: column;
       row-gap: 5px;
       align-items: baseline;
-      padding: 5px;
-      background-color: #1d1d1d;
+      visibility: hidden;
+      z-index: 0;
+      opacity: 0;
+      padding: 0;
+      // height: 0;
+      // background-color: #1d1d1d;
       border-radius: 5px;
 
       #goToTopOne {

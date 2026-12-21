@@ -65,6 +65,10 @@
         &:hover {
           cursor: pointer;
 
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
+
           #bgOne {
             filter: brightness(70%);
             transform: rotateZ(20deg);
@@ -77,6 +81,10 @@
               padding: 25px 30px;
             }
           }
+        }
+
+        @media (min-width: 300px) and (max-width: 767px) {
+          cursor: unset;
         }
 
         #bgOne {
@@ -168,6 +176,10 @@
         &:hover {
           cursor: pointer;
 
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
+
           #bgTwo {
             filter: brightness(70%);
             transform: rotateZ(20deg);
@@ -180,6 +192,10 @@
               padding: 25px 30px;
             }
           }
+        }
+
+        @media (min-width: 300px) and (max-width: 767px) {
+          cursor: unset;
         }
 
         #bgTwo {
@@ -271,6 +287,10 @@
         &:hover {
           cursor: pointer;
 
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
+
           #bgThree {
             filter: brightness(70%);
             transform: rotateZ(20deg);
@@ -283,6 +303,10 @@
               padding: 25px 30px;
             }
           }
+        }
+
+        @media (min-width: 300px) and (max-width: 767px) {
+          cursor: unset;
         }
 
         #bgThree {
@@ -374,6 +398,10 @@
         &:hover {
           cursor: pointer;
 
+          @media (min-width: 300px) and (max-width: 767px) {
+            cursor: unset;
+          }
+
           #bgFour {
             filter: brightness(70%);
             transform: rotateZ(20deg);
@@ -386,6 +414,10 @@
               padding: 25px 30px;
             }
           }
+        }
+
+        @media (min-width: 300px) and (max-width: 767px) {
+          cursor: unset;
         }
 
         #bgFour {

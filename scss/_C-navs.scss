@@ -425,6 +425,10 @@
       &:hover {
         background-color: #1d3520;
       }
+
+      @media (min-width: 300px) and (max-width: 767px) {
+        cursor: unset;
+      }
     }
 
     #navMobMenu {
@@ -489,6 +493,10 @@
                 width: 25px;
                 height: 25px;
                 cursor: pointer;
+
+                @media (min-width: 300px) and (max-width: 767px) {
+                  cursor: unset;
+                }
               }
             }
           }
@@ -516,6 +524,10 @@
               column-gap: 5px;
               align-items: center;
               cursor: pointer;
+
+              @media (min-width: 300px) and (max-width: 767px) {
+                cursor: unset;
+              }
 
               p {
                 width: fit-content;
@@ -554,6 +566,10 @@
                 font-size: 12px;
                 cursor: pointer;
                 opacity: 1;
+
+                @media (min-width: 300px) and (max-width: 767px) {
+                  cursor: unset;
+                }
               }
             }
 
@@ -597,6 +613,10 @@
               align-items: center;
               cursor: pointer;
 
+              @media (min-width: 300px) and (max-width: 767px) {
+                cursor: unset;
+              }
+
               p {
                 width: fit-content;
                 color: #cacaca;
@@ -634,6 +654,10 @@
                 font-size: 12px;
                 cursor: pointer;
                 opacity: 1;
+
+                @media (min-width: 300px) and (max-width: 767px) {
+                  cursor: unset;
+                }
               }
             }
 
@@ -677,6 +701,10 @@
               align-items: center;
               cursor: pointer;
 
+              @media (min-width: 300px) and (max-width: 767px) {
+                cursor: unset;
+              }
+
               p {
                 width: fit-content;
                 color: #cacaca;
@@ -714,6 +742,10 @@
                 font-size: 12px;
                 cursor: pointer;
                 opacity: 1;
+
+                @media (min-width: 300px) and (max-width: 767px) {
+                  cursor: unset;
+                }
               }
             }
 
@@ -757,6 +789,10 @@
               align-items: center;
               cursor: pointer;
 
+              @media (min-width: 300px) and (max-width: 767px) {
+                cursor: unset;
+              }
+
               p {
                 width: fit-content;
                 color: #cacaca;
@@ -794,6 +830,10 @@
                 font-size: 12px;
                 cursor: pointer;
                 opacity: 1;
+
+                @media (min-width: 300px) and (max-width: 767px) {
+                  cursor: unset;
+                }
               }
             }
 
@@ -850,6 +890,10 @@
               width: 20px;
               height: 20px;
               cursor: pointer;
+
+              @media (min-width: 300px) and (max-width: 767px) {
+                cursor: unset;
+              }
             }
 
             #x {
@@ -857,6 +901,10 @@
               width: 22px;
               height: 22px;
               cursor: pointer;
+
+              @media (min-width: 300px) and (max-width: 767px) {
+                cursor: unset;
+              }
             }
 
             #telegram {
@@ -864,6 +912,10 @@
               width: 19px;
               height: 19px;
               cursor: pointer;
+
+              @media (min-width: 300px) and (max-width: 767px) {
+                cursor: unset;
+              }
             }
 
             #youtube {
@@ -871,6 +923,10 @@
               width: 20px;
               height: 20px;
               cursor: pointer;
+
+              @media (min-width: 300px) and (max-width: 767px) {
+                cursor: unset;
+              }
             }
           }
         }
@@ -893,6 +949,10 @@
           &:hover {
             cursor: pointer;
             background-color: #1d3520;
+
+            @media (min-width: 300px) and (max-width: 767px) {
+              cursor: unset;
+            }
           }
         }
       }

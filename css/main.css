@@ -11,13 +11,19 @@
   flex-direction: column-reverse;
   row-gap: 5px;
   width: 250px;
-  height: fit-content;
+  height: 0;
   position: fixed;
   bottom: 20px;
   right: 20px;
   opacity: 1;
   z-index: 1;
   cursor: pointer;
+  animation: all 0.2s ease;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #B-container #backToTopFunction {
+    cursor: unset;
+  }
 }
 #B-container #backToTopFunction #goToButton {
   display: flex;
@@ -27,8 +33,10 @@
   align-self: end;
   width: 81px;
   padding: 10px;
+  border: none;
   border-radius: 5px;
   background-color: #1d1d1d;
+  animation: all 0.2s ease;
 }
 #B-container #backToTopFunction #goToButton:hover {
   background-color: #4b4b4b;
@@ -45,16 +53,17 @@
   text-transform: uppercase;
 }
 #B-container #backToTopFunction .goToContentsVisible {
+  display: flex;
+  flex-direction: column;
   visibility: visible;
   z-index: 1;
   opacity: 1;
-  display: flex;
-  flex-direction: column;
+  padding: 5px;
   row-gap: 5px;
   align-items: baseline;
-  padding: 5px;
   background-color: #1d1d1d;
   border-radius: 5px;
+  animation: 0.2s all ease;
 }
 #B-container #backToTopFunction .goToContentsVisible #goToTopOne {
   width: 100%;
@@ -156,15 +165,15 @@
   background-color: #4b4b4b;
 }
 #B-container #backToTopFunction .goToContents {
-  visibility: hidden;
-  z-index: 0;
-  opacity: 0;
+  animation: 0.2s all ease;
   display: flex;
   flex-direction: column;
   row-gap: 5px;
   align-items: baseline;
-  padding: 5px;
-  background-color: #1d1d1d;
+  visibility: hidden;
+  z-index: 0;
+  opacity: 0;
+  padding: 0;
   border-radius: 5px;
 }
 #B-container #backToTopFunction .goToContents #goToTopOne {
@@ -650,6 +659,11 @@
 #C-navs #navMob #navMobBurger:hover {
   background-color: #1d3520;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobBurger {
+    cursor: unset;
+  }
+}
 #C-navs #navMob #navMobMenu {
   width: 0;
   height: 100%;
@@ -709,6 +723,13 @@
   height: 25px;
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobFirstSec #allInOne #right #user,
+  #C-navs #navMob #navMobMenu #navMobContent #navMobFirstSec #allInOne #right #bag,
+  #C-navs #navMob #navMobMenu #navMobContent #navMobFirstSec #allInOne #right #search {
+    cursor: unset;
+  }
+}
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec {
   display: flex;
   flex-direction: column;
@@ -731,6 +752,11 @@
   column-gap: 5px;
   align-items: center;
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarHome #homeFront {
+    cursor: unset;
+  }
 }
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarHome #homeFront p {
   width: fit-content;
@@ -766,6 +792,11 @@
   font-size: 12px;
   cursor: pointer;
   opacity: 1;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarHome .homeListsVisible #list {
+    cursor: unset;
+  }
 }
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarHome .homeLists {
   opacity: 0;
@@ -804,6 +835,11 @@
   align-items: center;
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarAboutUs #aboutUsFront {
+    cursor: unset;
+  }
+}
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarAboutUs #aboutUsFront p {
   width: fit-content;
   color: #cacaca;
@@ -838,6 +874,11 @@
   font-size: 12px;
   cursor: pointer;
   opacity: 1;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarAboutUs .aboutUsListsVisible #list {
+    cursor: unset;
+  }
 }
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarAboutUs .aboutUsLists {
   opacity: 0;
@@ -876,6 +917,11 @@
   align-items: center;
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarProducts #productsFront {
+    cursor: unset;
+  }
+}
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarProducts #productsFront p {
   width: fit-content;
   color: #cacaca;
@@ -910,6 +956,11 @@
   font-size: 12px;
   cursor: pointer;
   opacity: 1;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarProducts .productsListsVisible #list {
+    cursor: unset;
+  }
 }
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarProducts .productsLists {
   opacity: 0;
@@ -948,6 +999,11 @@
   align-items: center;
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarBlogs #blogsFront {
+    cursor: unset;
+  }
+}
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarBlogs #blogsFront p {
   width: fit-content;
   color: #cacaca;
@@ -982,6 +1038,11 @@
   font-size: 12px;
   cursor: pointer;
   opacity: 1;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarBlogs .blogListsVisible #list {
+    cursor: unset;
+  }
 }
 #C-navs #navMob #navMobMenu #navMobContent #navMobSecondSec #navBarBlogs .blogLists {
   opacity: 0;
@@ -1032,11 +1093,21 @@
   height: 20px;
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSocialMedia #icons #instagram {
+    cursor: unset;
+  }
+}
 #C-navs #navMob #navMobMenu #navMobContent #navMobSocialMedia #icons #x {
   background-image: url("/images/C-navMob/svgs/mobile/x.svg");
   width: 22px;
   height: 22px;
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSocialMedia #icons #x {
+    cursor: unset;
+  }
 }
 #C-navs #navMob #navMobMenu #navMobContent #navMobSocialMedia #icons #telegram {
   background-image: url("/images/C-navMob/svgs/mobile/telegram.svg");
@@ -1044,11 +1115,21 @@
   height: 19px;
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSocialMedia #icons #telegram {
+    cursor: unset;
+  }
+}
 #C-navs #navMob #navMobMenu #navMobContent #navMobSocialMedia #icons #youtube {
   background-image: url("/images/C-navMob/svgs/mobile/youtube.svg");
   width: 20px;
   height: 20px;
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobSocialMedia #icons #youtube {
+    cursor: unset;
+  }
 }
 #C-navs #navMob #navMobMenu #navMobContent #navMobClose {
   width: 90%;
@@ -1068,6 +1149,11 @@
 #C-navs #navMob #navMobMenu #navMobContent #navMobClose:hover {
   cursor: pointer;
   background-color: #1d3520;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #C-navs #navMob #navMobMenu #navMobContent #navMobClose:hover {
+    cursor: unset;
+  }
 }
 
 #D-topOne {
@@ -1837,6 +1923,11 @@
   align-items: center;
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #F-topThree #topThreeLeft #topThreeContacts #download {
+    cursor: unset;
+  }
+}
 #F-topThree #topThreeLeft #topThreeContacts #download #pic {
   background-image: url("../images/F-topThree/svgs/download.svg");
   width: 21px;
@@ -1848,6 +1939,11 @@
   column-gap: 10px;
   align-items: center;
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #F-topThree #topThreeLeft #topThreeContacts #call {
+    cursor: unset;
+  }
 }
 #F-topThree #topThreeLeft #topThreeContacts #call #pic {
   background-image: url("../images/F-topThree/svgs/call.svg");
@@ -1891,6 +1987,13 @@
 }
 #F-topThree #topThreeLeft #topThreeButtons #read:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #F-topThree #topThreeLeft #topThreeButtons #read:hover {
+    cursor: unset;
+  }
+}
+#F-topThree #topThreeLeft #topThreeButtons #read:hover {
   background-color: #1d3520;
 }
 #F-topThree #topThreeLeft #topThreeButtons #shop {
@@ -1904,6 +2007,13 @@
 }
 #F-topThree #topThreeLeft #topThreeButtons #shop:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #F-topThree #topThreeLeft #topThreeButtons #shop:hover {
+    cursor: unset;
+  }
+}
+#F-topThree #topThreeLeft #topThreeButtons #shop:hover {
   background-color: #4b4b4b;
 }
 #F-topThree #topThreeRight {
@@ -2046,6 +2156,11 @@
 #G-midOne #midOneWheelsHolder #midOneWheelOne #pic:hover {
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #G-midOne #midOneWheelsHolder #midOneWheelOne #pic:hover {
+    cursor: unset;
+  }
+}
 #G-midOne #midOneWheelsHolder #midOneWheelOne #pic:hover #bgOne {
   filter: brightness(70%);
   transform: rotateZ(20deg);
@@ -2056,6 +2171,11 @@
 @media (min-width: 300px) and (max-width: 767px) {
   #G-midOne #midOneWheelsHolder #midOneWheelOne #pic:hover #one {
     padding: 25px 30px;
+  }
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #G-midOne #midOneWheelsHolder #midOneWheelOne #pic {
+    cursor: unset;
   }
 }
 #G-midOne #midOneWheelsHolder #midOneWheelOne #pic #bgOne {
@@ -2151,6 +2271,11 @@
 #G-midOne #midOneWheelsHolder #midOneWheelTwo #pic:hover {
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #G-midOne #midOneWheelsHolder #midOneWheelTwo #pic:hover {
+    cursor: unset;
+  }
+}
 #G-midOne #midOneWheelsHolder #midOneWheelTwo #pic:hover #bgTwo {
   filter: brightness(70%);
   transform: rotateZ(20deg);
@@ -2161,6 +2286,11 @@
 @media (min-width: 300px) and (max-width: 767px) {
   #G-midOne #midOneWheelsHolder #midOneWheelTwo #pic:hover #one {
     padding: 25px 30px;
+  }
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #G-midOne #midOneWheelsHolder #midOneWheelTwo #pic {
+    cursor: unset;
   }
 }
 #G-midOne #midOneWheelsHolder #midOneWheelTwo #pic #bgTwo {
@@ -2256,6 +2386,11 @@
 #G-midOne #midOneWheelsHolder #midOneWheelThree #pic:hover {
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #G-midOne #midOneWheelsHolder #midOneWheelThree #pic:hover {
+    cursor: unset;
+  }
+}
 #G-midOne #midOneWheelsHolder #midOneWheelThree #pic:hover #bgThree {
   filter: brightness(70%);
   transform: rotateZ(20deg);
@@ -2266,6 +2401,11 @@
 @media (min-width: 300px) and (max-width: 767px) {
   #G-midOne #midOneWheelsHolder #midOneWheelThree #pic:hover #one {
     padding: 25px 30px;
+  }
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #G-midOne #midOneWheelsHolder #midOneWheelThree #pic {
+    cursor: unset;
   }
 }
 #G-midOne #midOneWheelsHolder #midOneWheelThree #pic #bgThree {
@@ -2361,6 +2501,11 @@
 #G-midOne #midOneWheelsHolder #midOneWheelFour #pic:hover {
   cursor: pointer;
 }
+@media (min-width: 300px) and (max-width: 767px) {
+  #G-midOne #midOneWheelsHolder #midOneWheelFour #pic:hover {
+    cursor: unset;
+  }
+}
 #G-midOne #midOneWheelsHolder #midOneWheelFour #pic:hover #bgFour {
   filter: brightness(70%);
   transform: rotateZ(20deg);
@@ -2371,6 +2516,11 @@
 @media (min-width: 300px) and (max-width: 767px) {
   #G-midOne #midOneWheelsHolder #midOneWheelFour #pic:hover #one {
     padding: 25px 30px;
+  }
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #G-midOne #midOneWheelsHolder #midOneWheelFour #pic {
+    cursor: unset;
   }
 }
 #G-midOne #midOneWheelsHolder #midOneWheelFour #pic #bgFour {
@@ -2540,7 +2690,19 @@
 }
 #H-midTwo #midTwoBackgrounds #bgTwo #read:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #H-midTwo #midTwoBackgrounds #bgTwo #read:hover {
+    cursor: unset;
+  }
+}
+#H-midTwo #midTwoBackgrounds #bgTwo #read:hover {
   background-color: #4b4b4b;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #H-midTwo #midTwoBackgrounds #bgTwo #read {
+    cursor: unset;
+  }
 }
 #H-midTwo #midTwoBackgrounds #bgThree {
   width: 33%;
@@ -2913,6 +3075,13 @@
 }
 #J-midFour #play:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #J-midFour #play:hover {
+    cursor: unset;
+  }
+}
+#J-midFour #play:hover {
   background-color: #4b4b4b;
 }
 
@@ -3245,7 +3414,7 @@
 }
 @media (min-width: 300px) and (max-width: 449px) {
   #L-bottomTwo #bottomTwoMidSec #right {
-    margin-top: -80px;
+    margin-top: -150px;
   }
 }
 @media (min-width: 449px) and (max-width: 599px) {
@@ -3393,6 +3562,13 @@
 }
 #L-bottomTwo #bottomTwoMidSec #right #allInOne #overview #overviewButtons #add:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #L-bottomTwo #bottomTwoMidSec #right #allInOne #overview #overviewButtons #add:hover {
+    cursor: unset;
+  }
+}
+#L-bottomTwo #bottomTwoMidSec #right #allInOne #overview #overviewButtons #add:hover {
   background-color: #1d3520;
 }
 #L-bottomTwo #bottomTwoMidSec #right #allInOne #overview #overviewButtons #info {
@@ -3401,6 +3577,13 @@
 }
 #L-bottomTwo #bottomTwoMidSec #right #allInOne #overview #overviewButtons #info:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #L-bottomTwo #bottomTwoMidSec #right #allInOne #overview #overviewButtons #info:hover {
+    cursor: unset;
+  }
+}
+#L-bottomTwo #bottomTwoMidSec #right #allInOne #overview #overviewButtons #info:hover {
   background-color: #4b4b4b;
 }
 #L-bottomTwo #bottomTwoBottom {
@@ -3575,6 +3758,13 @@
 }
 #L-bottomTwo #bottomTwoBottom #first #cartOne:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #L-bottomTwo #bottomTwoBottom #first #cartOne:hover {
+    cursor: unset;
+  }
+}
+#L-bottomTwo #bottomTwoBottom #first #cartOne:hover {
   background-color: #1d3520;
 }
 #L-bottomTwo #bottomTwoBottom #sec {
@@ -3724,6 +3914,13 @@
 }
 #L-bottomTwo #bottomTwoBottom #sec #cartTwo:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #L-bottomTwo #bottomTwoBottom #sec #cartTwo:hover {
+    cursor: unset;
+  }
+}
+#L-bottomTwo #bottomTwoBottom #sec #cartTwo:hover {
   background-color: #1d3520;
 }
 #L-bottomTwo #bottomTwoBottom #third {
@@ -3873,6 +4070,13 @@
 }
 #L-bottomTwo #bottomTwoBottom #third #cartThree:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #L-bottomTwo #bottomTwoBottom #third #cartThree:hover {
+    cursor: unset;
+  }
+}
+#L-bottomTwo #bottomTwoBottom #third #cartThree:hover {
   background-color: #1d3520;
 }
 #L-bottomTwo #bottomTwoBottom #fourth {
@@ -4022,6 +4226,13 @@
 }
 #L-bottomTwo #bottomTwoBottom #fourth #cartFour:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #L-bottomTwo #bottomTwoBottom #fourth #cartFour:hover {
+    cursor: unset;
+  }
+}
+#L-bottomTwo #bottomTwoBottom #fourth #cartFour:hover {
   background-color: #1d3520;
 }
 
@@ -4323,12 +4534,19 @@
 @media (min-width: 379px) and (max-width: 1266px) {
   #M-bottomThree #allInOne #right #email #subscribe {
     width: 33%;
-    height: 45px;
+    height: 46px;
     font-size: 12px;
   }
 }
 #M-bottomThree #allInOne #right #email #subscribe:hover {
   cursor: pointer;
+}
+@media (min-width: 300px) and (max-width: 767px) {
+  #M-bottomThree #allInOne #right #email #subscribe:hover {
+    cursor: unset;
+  }
+}
+#M-bottomThree #allInOne #right #email #subscribe:hover {
   background-color: #1d3520;
 }
 #M-bottomThree #allInOne #right #agreement {
