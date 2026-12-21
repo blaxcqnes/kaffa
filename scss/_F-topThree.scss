@@ -1,0 +1,280 @@
+#F-topThree {
+  display: flex;
+  flex-direction: row;
+  column-gap: 4%;
+  width: 100%;
+  padding: 30px 20px 30px 20px;
+  background-color: #ffffff;
+
+  @media (min-width: 300px) and (max-width: 1023px) {
+    flex-direction: column;
+    row-gap: 90px;
+  }
+
+  #topThreeLeft {
+    display: flex;
+    flex-direction: column;
+    row-gap: 50px;
+    width: 58%;
+
+    @media (min-width: 300px) and (max-width: 1023px) {
+      width: inherit;
+    }
+
+    #topThreeTexts {
+      display: flex;
+      flex-direction: column;
+
+      @include breakPoints(tablet) {
+        align-items: center;
+      }
+
+      #one {
+        font-size: 40px;
+        font-weight: 700;
+        color: #4d8b55;
+
+        @include breakPoints(small) {
+          font-size: 22px;
+          text-align: center;
+        }
+
+        @include breakPoints(mobile) {
+          font-size: 32px;
+          text-align: center;
+        }
+
+        @include breakPoints(laptop) {
+          font-size: 33px;
+        }
+      }
+
+      #two {
+        font-size: 40px;
+        font-weight: 700;
+        color: #353535;
+
+        @include breakPoints(small) {
+          font-size: 22px;
+          text-align: center;
+        }
+
+        @include breakPoints(mobile) {
+          font-size: 32px;
+          text-align: center;
+        }
+
+        @include breakPoints(laptop) {
+          font-size: 33px;
+        }
+      }
+
+      #three {
+        width: 80%;
+        margin-top: 25px;
+        font-size: 17px;
+        color: #353535;
+        text-align: justify;
+
+        @media (min-width: 300px) and (max-width: 767px) {
+          font-size: 13px;
+          align-self: center;
+        }
+
+        @media (min-width: 767px) and (max-width: 1439px) {
+          font-size: 13px;
+        }
+
+        @media (min-width: 1439px) and (max-width: 1839px) {
+          font-size: 14px;
+        }
+      }
+    }
+
+    #topThreeContacts {
+      display: flex;
+      flex-direction: row;
+      column-gap: 45px;
+      align-items: center;
+      width: fit-content;
+
+      @include breakPoints(small) {
+        display: flex;
+        flex-direction: column;
+        row-gap: 25px;
+        align-self: center;
+      }
+
+      @media (min-width: 399px) and (max-width: 1023px) {
+        display: flex;
+        flex-direction: row;
+        align-self: center;
+      }
+
+      p {
+        font-size: 17px;
+        font-weight: 700;
+        color: #353535;
+
+        @include breakPoints(small) {
+          font-size: 14px;
+        }
+
+        @include breakPoints(mobile) {
+          font-size: 15px;
+        }
+
+        @media (min-width: 767px) and (max-width: 1439px) {
+          font-size: 16px;
+        }
+      }
+
+      #download {
+        display: flex;
+        flex-direction: row;
+        column-gap: 10px;
+        align-items: center;
+        cursor: pointer;
+
+        #pic {
+          background-image: url('../images/F-topThree/svgs/download.svg');
+          width: 21px;
+          height: 21px;
+        }
+      }
+
+      #call {
+        display: flex;
+        flex-direction: row;
+        column-gap: 10px;
+        align-items: center;
+        cursor: pointer;
+
+        #pic {
+          background-image: url('../images/F-topThree/svgs/call.svg');
+          width: 21px;
+          height: 21px;
+        }
+      }
+    }
+
+    #topThreeButtons {
+      display: flex;
+      flex-direction: row;
+      column-gap: 40px;
+      width: 100%;
+      height: 80%;
+
+      @include breakPoints(small) {
+        flex-direction: column;
+        row-gap: 20px;
+        align-items: center;
+      }
+
+      @media (min-width: 399px) and (max-width: 719px) {
+        flex-direction: column;
+        row-gap: 20px;
+        align-items: center;
+      }
+
+      @include breakPoints(tablet) {
+        justify-content: center;
+      }
+
+      #read {
+        width: 250px;
+        height: 60px;
+        border: none;
+        border-radius: 40px;
+        background-color: #4d8b55;
+        font-size: 13px;
+        color: #efefef;
+
+        &:hover {
+          cursor: pointer;
+          background-color: #1d3520;
+        }
+      }
+
+      #shop {
+        width: 250px;
+        height: 60px;
+        border: none;
+        border-radius: 40px;
+        background-color: #1d1d1d;
+        font-size: 13px;
+        color: #cacaca;
+
+        &:hover {
+          cursor: pointer;
+          background-color: #4b4b4b;
+        }
+      }
+    }
+  }
+
+  #topThreeRight {
+    display: flex;
+    flex-direction: row;
+    column-gap: 5px;
+    width: 38%;
+    align-items: center;
+    position: relative;
+    align-self: center;
+
+    @media (min-width: 300px) and (max-width: 1023px) {
+      flex-direction: column;
+      row-gap: 5px;
+      width: inherit;
+    }
+
+    #one {
+      width: min-content;
+      align-self: flex-start;
+      color: #353535;
+      font-weight: 700;
+      padding: 30px;
+      border-radius: 50%;
+      box-shadow: 0em 0em 5px #969696;
+      text-align: center;
+
+      @media (min-width: 300px) and (max-width: 1023px) {
+        align-self: center;
+      }
+
+      span {
+        color: #4d8b55;
+        font-weight: 700;
+        text-align: start;
+      }
+    }
+
+    #pic {
+      background-image: url('../images/F-topThree/pouringBEANS.jpg');
+      width: 350px;
+      height: 350px;
+      background-repeat: no-repeat;
+      background-size: contain;
+      align-self: center;
+
+      @include breakPoints(small) {
+        width: 280px;
+        height: 280px;
+      }
+
+      @include breakPoints(mobile) {
+        width: 300px;
+        height: 300px;
+      }
+
+      @include breakPoints(tablet) {
+        width: 380px;
+        height: 380px;
+      }
+
+      @media (min-width: 1023px) and (max-width: 1199px) {
+        height: 280px;
+      }
+    }
+  }
+}
